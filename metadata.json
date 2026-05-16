@@ -1,0 +1,6 @@
+{
+  "name": "PyIDE Lite",
+  "description": "An ultra-lightweight Python IDE and Notebook environment powered by Pyodide, featuring a package manager and AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

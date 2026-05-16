@@ -1,0 +1,71 @@
+.editor-textarea textarea {
+  outline: none;
+}
+
+.editor-textarea pre {
+  pointer-events: none;
+}
+
+/* Prism shades for High Density theme */
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+  color: #555555;
+  font-style: italic;
+}
+
+.token.punctuation {
+  color: #666666;
+}
+
+.token.namespace {
+  opacity: .7;
+}
+
+.token.property,
+.token.tag,
+.token.boolean,
+.token.number,
+.token.constant,
+.token.symbol,
+.token.deleted {
+  color: #fdba74; /* orange-300ish */
+}
+
+.token.selector,
+.token.attr-name,
+.token.string,
+.token.char,
+.token.builtin,
+.token.inserted {
+  color: #86efac; /* green-300ish */
+}
+
+.token.operator,
+.token.entity,
+.token.url,
+.language-css .token.string,
+.style .token.string {
+  color: #a0a0a0;
+}
+
+.token.atrule,
+.token.attr-value,
+.token.keyword {
+  color: #c084fc; /* purple-400 */
+}
+
+.token.function {
+  color: #fde047; /* yellow-300 */
+}
+
+.token.class-name {
+  color: #60a5fa; /* blue-400 */
+}
+
+.token.regex,
+.token.important,
+.token.variable {
+  color: #86efac;
+}

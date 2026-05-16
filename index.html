@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PyIDE Lite</title>
+    <script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js"></script>
+    <link rel="manifest" href="data:application/manifest+json,{%22name%22:%22PyIDE%20Lite%22,%22short_name%22:%22PyIDE%22,%22start_url%22:%22.%22,%22display%22:%22standalone%22,%22background_color%22:%22%23000000%22,%22theme_color%22:%22%23000000%22,%22icons%22:[{%22src%22:%22https://cdn-icons-png.flaticon.com/512/5968/5968350.png%22,%22sizes%22:%22512x512%22,%22type%22:%22image/png%22}]} " />
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('data:application/javascript,self.addEventListener(%22fetch%22,()=>null)').catch(() => {});
+        });
+      }
+    </script>
+  </head>
+  <body class="bg-zinc-950 text-zinc-100 overflow-hidden">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
